@@ -1,5 +1,5 @@
 {
-  "Routes": [
+  "Routes":[
     {
       "UpstreamPathTemplate": "/gateway/doctors",
       "DownstreamPathTemplate": "/api/Doctor",
@@ -10,7 +10,10 @@
           "Host": "localhost",
           "Port": 5236
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/doctors/{id}",
@@ -22,7 +25,10 @@
           "Host": "localhost",
           "Port": 5236
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/patients",
@@ -34,7 +40,10 @@
           "Host": "localhost",
           "Port": 5236
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/patients/{id}",
@@ -46,7 +55,10 @@
           "Host": "localhost",
           "Port": 5236
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/receptionists",
@@ -58,7 +70,10 @@
           "Host": "localhost",
           "Port": 5236
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/receptionists/{id}",
@@ -70,7 +85,10 @@
           "Host": "localhost",
           "Port": 5236
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/services",
@@ -82,7 +100,10 @@
           "Host": "localhost",
           "Port": 5071
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/services/{id}",
@@ -94,7 +115,10 @@
           "Host": "localhost",
           "Port": 5071
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/service-categories",
@@ -106,7 +130,10 @@
           "Host": "localhost",
           "Port": 5071
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/service-categories/{id}",
@@ -118,7 +145,10 @@
           "Host": "localhost",
           "Port": 5071
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/offices",
@@ -130,7 +160,10 @@
           "Host": "localhost",
           "Port": 5235
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/offices/{id}",
@@ -142,7 +175,10 @@
           "Host": "localhost",
           "Port": 5235
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/appointments",
@@ -154,7 +190,10 @@
           "Host": "localhost",
           "Port": 5018
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     },
     {
       "UpstreamPathTemplate": "/gateway/appointments/{id}",
@@ -166,7 +205,10 @@
           "Host": "localhost",
           "Port": 5018
         }
-      ]
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      }
     }
   ],
   "GlobalConfiguration": {
