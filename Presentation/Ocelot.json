@@ -1,0 +1,175 @@
+{
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/gateway/doctors",
+      "DownstreamPathTemplate": "/api/Doctor",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5236
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/doctors/{id}",
+      "DownstreamPathTemplate": "/api/Doctor/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5236
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/patients",
+      "DownstreamPathTemplate": "/api/Patient",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5236
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/patients/{id}",
+      "DownstreamPathTemplate": "/api/Patient/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5236
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/receptionists",
+      "DownstreamPathTemplate": "/api/Receptionist",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5236
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/receptionists/{id}",
+      "DownstreamPathTemplate": "/api/Receptionist/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5236
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/services",
+      "DownstreamPathTemplate": "/api/Service",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5071
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/services/{id}",
+      "DownstreamPathTemplate": "/api/Service/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5071
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/service-categories",
+      "DownstreamPathTemplate": "/api/ServiceCategory",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5071
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/service-categories/{id}",
+      "DownstreamPathTemplate": "/api/ServiceCategory/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5071
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/offices",
+      "DownstreamPathTemplate": "/api/Office",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5235
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/offices/{id}",
+      "DownstreamPathTemplate": "/api/Office/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5235
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/appointments",
+      "DownstreamPathTemplate": "/api/Appointment",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5018
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/gateway/appointments/{id}",
+      "DownstreamPathTemplate": "/api/Appointment/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5018
+        }
+      ]
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:5000"
+  }
+}
