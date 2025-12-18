@@ -1,5 +1,5 @@
 {
-  "Routes":[
+  "Routes": [
     {
       "UpstreamPathTemplate": "/gateway/doctors",
       "DownstreamPathTemplate": "/api/Doctor",
@@ -210,8 +210,5 @@
         "AuthenticationProviderKey": "Bearer"
       }
     }
-  ],
-  "GlobalConfiguration": {
-    "BaseUrl": "http://localhost:5000"
-  }
+  ]
 }
